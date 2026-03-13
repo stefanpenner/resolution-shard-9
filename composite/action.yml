@@ -1,0 +1,9 @@
+name: 'Shard 9 Composite'
+description: 'Composite from shard 9 referencing other shards'
+runs:
+  using: 'composite'
+  steps:
+    - uses: stefanpenner/resolution-shard-10/leaf@main
+    - uses: stefanpenner/resolution-shard-4/leaf@main
+    - run: echo "shard-9/composite done"
+      shell: bash
